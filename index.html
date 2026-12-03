@@ -3,9 +3,9 @@
 <style>
 :root{color-scheme:dark;--bg:#090d16;--panel:#111827;--panel2:#172235;--line:#263449;--muted:#91a0b7;--text:#edf3ff;--blue:#78a9ff;--green:#53d6a0;--amber:#ffc66d;--red:#ff8585}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% -10%,#1a2a49 0,transparent 38%),var(--bg);color:var(--text);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{max-width:1200px;margin:auto;padding:22px 18px 80px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.brand{font-size:21px;font-weight:750;letter-spacing:-.5px}.brand small{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:1.5px;margin-top:4px}.pill{border:1px solid var(--line);border-radius:99px;padding:7px 11px;color:var(--muted);font-size:12px}.nav{display:flex;gap:8px;overflow:auto;margin:0 0 18px;padding-bottom:5px}.nav button,.btn{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:10px 14px;border-radius:12px;white-space:nowrap}.nav button.active,.btn.primary{background:#1b3154;color:#eaf2ff;border-color:#31588e}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{background:linear-gradient(145deg,#141f31,#101725);border:1px solid var(--line);border-radius:18px;padding:17px;min-width:0}.label{font-size:12px;color:var(--muted)}.big{font-size:30px;font-weight:750;letter-spacing:-1px;margin:8px 0}.bar{height:7px;background:#263449;border-radius:99px;overflow:hidden}.bar span{display:block;height:100%;background:var(--blue);border-radius:99px}.subj{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.subject-dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:7px}.section{margin-top:18px}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:20px 0 12px}.sectionhead h2{font-size:17px;margin:0}.muted{color:var(--muted)}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.chapter{margin:9px 0;background:#111a29;border:1px solid var(--line);border-radius:14px;overflow:hidden}.chhead{display:flex;align-items:center;justify-content:space-between;padding:13px 14px;gap:10px}.chname{font-weight:650}.chmeta{font-size:12px;color:var(--muted);margin-top:4px}.chapter-toggle{width:20px;height:20px;flex:none;accent-color:#75a7ff;margin:0 2px 0 0}.chtitle{display:flex;align-items:center;gap:10px;min-width:0}.chtitle>div{min-width:0}.topics{padding:0 14px 13px;border-top:1px solid #202d40}.topic{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #1c293b;font-size:13px}.topic:last-child{border:0}.topic input{accent-color:#75a7ff;width:18px;height:18px;flex:none;margin:0}.tag{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:4px 7px;border-radius:99px}.subject-tabs{display:flex;gap:8px;margin:12px 0}.subject-tabs button{flex:1}.field{background:#0d1421;color:var(--text);border:1px solid var(--line);padding:11px 12px;border-radius:11px;width:100%;min-width:0}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.recommend{border-left:3px solid var(--amber);padding:10px 12px;background:#171e2a;border-radius:0 10px 10px 0;margin:9px 0}.recommend strong{display:block;margin-bottom:4px}.empty{color:var(--muted);padding:20px;text-align:center;border:1px dashed var(--line);border-radius:13px}.foot{font-size:11px;color:var(--muted);margin-top:28px;line-height:1.6}.hidden{display:none!important}.tiny{font-size:11px;color:var(--muted)}@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app{padding:16px 13px 70px}.big{font-size:26px}.formgrid{grid-template-columns:1fr}}@media(min-width:900px){.app{padding:28px}.layout{display:grid;grid-template-columns:1.5fr 1fr;gap:14px}.layout>.section{margin-top:0}}
-</style></head><body><main class="app">
+.testcard{margin:10px 0}.stage{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted);padding:6px 0}.stage input{width:18px;height:18px;accent-color:#75a7ff}.testsubject{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}.testtopic{padding:9px 0;border-bottom:1px solid #263449}.testtopic:last-child{border:0}.statusline{display:flex;justify-content:space-between;gap:8px;align-items:center}</style></head><body><main class="app">
 <header class="top"><div class="brand">JEE COMPASS <small>YOUR 2027 PREPARATION SYSTEM</small></div><span class="pill">OFFLINE-READY · FREE</span></header>
-<nav class="nav" id="nav"><button class="active" data-page="overview">Overview</button><button data-page="syllabus">Syllabus</button><button data-page="revision">Revision</button><button data-page="exams">Exam calendar</button><button data-page="backup">Backup</button></nav>
+<nav class="nav" id="nav"><button class="active" data-page="overview">Overview</button><button data-page="syllabus">Syllabus</button><button data-page="revision">Revision</button><button data-page="tests">Test planner</button><button data-page="backup">Backup</button></nav>
 <section id="overview" class="page">
 <div class="grid" id="summary"></div>
 <div class="layout">
@@ -14,7 +14,24 @@
 </div></section>
 <section id="syllabus" class="page hidden"><div class="sectionhead"><div><h2>Official JEE Main 2027 · Paper 1</h2><div class="tiny">Tick a chapter checkbox to mark all its subtopics complete, or track them individually.</div></div><a class="tag" href="https://jeemain.nta.nic.in/documents/" target="_blank">NTA source ↗</a></div><div class="subject-tabs"><button class="btn active" data-subject="Physics">Physics</button><button class="btn" data-subject="Chemistry">Chemistry</button><button class="btn" data-subject="Mathematics">Maths</button></div><div id="chapters"></div></section>
 <section id="revision" class="page hidden"><div class="sectionhead"><div><h2>Revision centre</h2><div class="tiny">Record a revision date and confidence for each chapter.</div></div></div><div class="card"><div class="formgrid"><div><label class="label">Subject</label><select id="revSubject" class="field"></select></div><div><label class="label">Chapter</label><select id="revChapter" class="field"></select></div><div><label class="label">Revision date</label><input id="revDate" class="field" type="date"></div><div><label class="label">Confidence</label><select id="confidence" class="field"><option value="1">Needs work</option><option value="2" selected>Okay</option><option value="3">Confident</option></select></div></div><button class="btn primary" id="saveRevision" style="margin-top:12px">Save revision</button></div><div class="sectionhead"><h2>Suggested next chapters</h2><span class="tiny">Exam proximity + overdue + confidence</span></div><div id="revisionList"></div><div class="foot">Suggestions are rule-based, not AI-generated. Chapters in an upcoming test and chapters not revised recently receive higher priority.</div></section>
-<section id="exams" class="page hidden"><div class="sectionhead"><div><h2>Your test schedule</h2><div class="tiny">Add ALLEN tests, revision tests or JEE dates.</div></div></div><div class="card"><div class="formgrid"><div><label class="label">Test name</label><input id="examName" class="field" placeholder="e.g. Major Test 04"></div><div><label class="label">Date</label><input id="examDate" class="field" type="date"></div><div><label class="label">Subjects</label><select id="examSubject" class="field"><option>Physics</option><option>Chemistry</option><option>Mathematics</option><option>All subjects</option></select></div><div><label class="label">Chapters (comma-separated)</label><input id="examChapters" class="field" placeholder="e.g. Rotational Motion, SHM"></div></div><button class="btn primary" id="addExam" style="margin-top:12px">Add test</button></div><div id="examList" class="section"></div></section>
+<section id="tests" class="page hidden">
+<div class="sectionhead"><div><h2>Test planner & preparation tracker</h2><div class="tiny">Create tests and track preparation chapter-wise, separately from your normal syllabus.</div></div></div>
+<div class="card">
+<div class="formgrid">
+<div><label class="label">Test name</label><input id="testName" class="field" placeholder="e.g. ALLEN Major Test 05"></div>
+<div><label class="label">Test date</label><input id="testDate" class="field" type="date"></div>
+</div>
+<div class="sectionhead"><h3 style="margin:0;font-size:14px">Add chapters to this test</h3><span class="tiny">Choose subject → chapter</span></div>
+<div class="formgrid">
+<div><label class="label">Subject</label><select id="testPickSubject" class="field"></select></div>
+<div><label class="label">Chapter</label><select id="testPickChapter" class="field"></select></div>
+</div>
+<div class="row" style="margin-top:10px"><button class="btn" id="testAddChapter">Add this chapter</button><span class="tiny" id="testDraftCount">0 chapters selected</span></div>
+<div id="testDraftChapters" class="tiny" style="margin-top:10px"></div>
+<button class="btn primary" id="testCreate" style="margin-top:13px;width:100%">Create test</button>
+</div>
+<div class="sectionhead"><h2>Your tests</h2></div><div id="testList"></div>
+</section>
 <section id="backup" class="page hidden"><div class="card"><h2 style="margin-top:0">Your data belongs to you</h2><p class="muted">Progress, revision history and exam dates are saved in this browser on this device. Export a backup regularly and import it on another device to transfer your data.</p><div class="row"><button class="btn primary" id="export">Export backup</button><label class="btn">Import backup<input id="importFile" type="file" accept="application/json" hidden></label><button class="btn" id="reset">Reset all data</button></div></div><div class="foot">To use this as an installable iPad/iPhone home-screen app, host this folder on a free HTTPS static host such as GitHub Pages, then open the site in Safari and choose Share → Add to Home Screen. Local browser storage does not automatically sync between devices.</div></section>
 <footer class="foot">Syllabus reference: NTA JEE Main 2027, Paper 1 (B.E./B.Tech). The chapter/subtopic checklist is a structured study aid based on the official syllabus; check the linked NTA PDF for exact wording and any corrections. JEE Advanced is not included in this first version.</footer>
 </main>
@@ -24,7 +41,7 @@ const subjects=Object.keys(syllabus);
 const STORE='jee-compass-2027-v1';
 let state=load();
 let currentSubject='Physics';
-function blank(){return {done:{},revisions:{},exams:[]}}
+function blank(){return {done:{},revisions:{},tests:[]}}
 function load(){try{return {...blank(),...JSON.parse(localStorage.getItem(STORE)||'{}')}}catch(e){return blank()}}
 function save(){localStorage.setItem(STORE,JSON.stringify(state));renderAll()}
 function key(s,c,t){return s+'||'+c+'||'+t}
@@ -36,19 +53,90 @@ function daysAgo(date){return Math.floor((new Date(dateNow())-new Date(date))/(8
 function renderSummary(){let t=total();document.getElementById('summary').innerHTML=`<div class="card"><div class="label">Overall syllabus</div><div class="big">${t.pct}%</div><div class="bar"><span style="width:${t.pct}%"></span></div><div class="tiny" style="margin-top:8px">${t.done} / ${t.all} subtopics</div></div>`+subjects.map(s=>{let x=stats(s);return `<div class="card"><div class="label">${s}</div><div class="big">${x.pct}%</div><div class="bar"><span style="width:${x.pct}%"></span></div><div class="tiny" style="margin-top:8px">${x.done} / ${x.all} subtopics</div></div>`}).join('')}
 function renderSubjects(){document.getElementById('subjectCards').innerHTML=subjects.map((s,i)=>{let x=stats(s);return `<div class="card" style="margin-bottom:10px"><div class="subj"><strong>${s}</strong><strong>${x.pct}%</strong></div><div class="bar"><span style="width:${x.pct}%"></span></div><div class="tiny" style="margin-top:8px">${x.done} of ${x.all} subtopics completed</div></div>`}).join('')}
 function renderChapters(){document.querySelectorAll('[data-subject]').forEach(b=>b.classList.toggle('active',b.dataset.subject===currentSubject));let root=document.getElementById('chapters');root.innerHTML=syllabus[currentSubject].map(([c,ts])=>{let d=ts.filter(t=>state.done[key(currentSubject,c,t)]).length,p=Math.round(d/ts.length*100);return `<article class="chapter"><div class="chhead"><div class="chtitle"><input class="chapter-toggle" type="checkbox" data-chapter-toggle="${esc(c)}" aria-label="Mark all ${esc(c)} subtopics complete" ${d===ts.length?'checked':''}><div><div class="chname">${esc(c)}</div><div class="chmeta">${d}/${ts.length} subtopics · ${p}%</div></div></div><span class="tag">${p}%</span></div><div class="topics">${ts.map(t=>`<label class="topic"><input type="checkbox" data-check="${esc(key(currentSubject,c,t))}" ${state.done[key(currentSubject,c,t)]?'checked':''}><span>${esc(t)}</span></label>`).join('')}</div></article>`}).join('');root.querySelectorAll('[data-chapter-toggle]').forEach(el=>{let c=el.dataset.chapterToggle,ts=syllabus[currentSubject].find(([name])=>name===c)[1],d=ts.filter(t=>state.done[key(currentSubject,c,t)]).length;el.indeterminate=d>0&&d<ts.length;el.addEventListener('change',e=>{ts.forEach(t=>{state.done[key(currentSubject,c,t)]=e.target.checked});save()})});root.querySelectorAll('[data-check]').forEach(el=>el.addEventListener('change',e=>{state.done[e.target.dataset.check]=e.target.checked;save()}))}
-function recommendations(){let now=dateNow();let upcoming=state.exams.filter(e=>e.date>=now).sort((a,b)=>a.date.localeCompare(b.date));let scores=[];subjects.forEach(s=>syllabus[s].forEach(([c,ts])=>{let completed=ts.filter(t=>state.done[key(s,c,t)]).length;let rev=state.revisions[s+'||'+c];let age=rev?daysAgo(rev.date):45;let conf=rev?Number(rev.confidence):1;let exam=upcoming.find(e=>e.chapters.toLowerCase().includes(c.toLowerCase())&&(e.subject===s||e.subject==='All subjects'));let score=(Math.min(Math.max(age,0),60)/10)+(4-conf)*2+(exam?8:0)+(completed===0?1:0);if(completed>0||rev||exam)scores.push({s,c,score,age,conf,exam,completed,total:ts.length})}));return scores.sort((a,b)=>b.score-a.score).slice(0,8)}
+function recommendations(){let now=dateNow();let upcoming=(state.tests||[]).filter(e=>e.date>=now).sort((a,b)=>a.date.localeCompare(b.date));let scores=[];subjects.forEach(s=>syllabus[s].forEach(([c,ts])=>{let completed=ts.filter(t=>state.done[key(s,c,t)]).length;let rev=state.revisions[s+'||'+c];let age=rev?daysAgo(rev.date):45;let conf=rev?Number(rev.confidence):1;let exam=upcoming.find(e=>(e.chapters||[]).some(ch=>ch.chapter===c&&ch.subject===s));let score=(Math.min(Math.max(age,0),60)/10)+(4-conf)*2+(exam?8:0)+(completed===0?1:0);if(completed>0||rev||exam)scores.push({s,c,score,age,conf,exam,completed,total:ts.length})}));return scores.sort((a,b)=>b.score-a.score).slice(0,8)}
 function renderRecs(target){let list=recommendations();document.getElementById(target).innerHTML=list.length?list.map(r=>`<div class="recommend"><strong>${esc(r.c)} <span class="tag">${esc(r.s)}</span></strong><div class="tiny">${r.exam?'In '+esc(r.exam.name)+' · '+r.exam.date+' · ':''}${r.age>=45?'No revision record / overdue':`Last revised ${r.age} day(s) ago`} · Confidence: ${['','Needs work','Okay','Confident'][r.conf]}</div></div>`).join(''):'<div class="empty">Start checking subtopics and logging revisions to receive suggestions.</div>'}
-function renderExams(){let arr=[...state.exams].sort((a,b)=>a.date.localeCompare(b.date));document.getElementById('examList').innerHTML=arr.length?arr.map((e,i)=>`<div class="card" style="margin-bottom:9px"><div class="subj"><strong>${esc(e.name)}</strong><button class="btn" data-del="${i}">Remove</button></div><div class="muted">${esc(e.date)} · ${esc(e.subject)}</div><div class="tiny" style="margin-top:7px">${esc(e.chapters||'No chapters specified')}</div></div>`).join(''):'<div class="empty">No tests added yet.</div>';document.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{state.exams.splice(Number(b.dataset.del),1);save()});let up=arr.filter(e=>e.date>=dateNow()).slice(0,4);document.getElementById('dashExams').innerHTML=up.length?up.map(e=>`<div class="recommend"><strong>${esc(e.name)}</strong><div class="tiny">${esc(e.date)} · ${esc(e.subject)}</div></div>`).join(''):'<div class="empty">No upcoming tests added.</div>'}
 function fillRev(){let s=document.getElementById('revSubject');s.innerHTML=subjects.map(x=>`<option>${x}</option>`).join('');s.onchange=fillChapters;fillChapters();document.getElementById('revDate').value=dateNow()}
 function fillChapters(){let s=document.getElementById('revSubject').value;document.getElementById('revChapter').innerHTML=syllabus[s].map(([c])=>`<option>${esc(c)}</option>`).join('')}
-function renderAll(){renderSummary();renderSubjects();renderChapters();renderRecs('revisionList');renderRecs('dashRevisions');renderExams()}
+
+let testDraft=[];
+function fillTestPicker(){
+  const s=document.getElementById('testPickSubject').value||subjects[0];
+  document.getElementById('testPickChapter').innerHTML=syllabus[s].map(([c])=>`<option>${esc(c)}</option>`).join('');
+}
+function renderTestDraft(){
+  document.getElementById('testDraftCount').textContent=`${testDraft.length} chapter(s) selected`;
+  document.getElementById('testDraftChapters').innerHTML=testDraft.map(x=>`<div>• ${esc(x.subject)} — ${esc(x.chapter)}</div>`).join('');
+}
+function renderTests(){
+  const arr=[...(state.tests||[])].sort((a,b)=>a.date.localeCompare(b.date));
+  const upcoming=arr.filter(t=>t.date>=dateNow()).slice(0,4);
+  document.getElementById('dashExams').innerHTML=upcoming.length?upcoming.map(t=>`<div class="recommend"><strong>${esc(t.name)}</strong><div class="tiny">${esc(t.date)} · ${(t.chapters||[]).length} chapters</div></div>`).join(''):'<div class="empty">No upcoming tests added.</div>';
+  document.getElementById('testList').innerHTML=arr.length?arr.map(test=>{
+    const chapters=test.chapters||[],n=chapters.length;
+    const done=chapters.reduce((a,c)=>a+Object.values(c.stages||{}).filter(Boolean).length,0);
+    const pct=n?Math.round(done/(n*3)*100):0;
+    const subjectBlocks=subjects.map(subject=>{
+      const cs=chapters.filter(c=>c.subject===subject);
+      if(!cs.length)return '';
+      return `<div class="testsubject"><strong>${esc(subject)}</strong>${cs.map(c=>{
+        const i=chapters.indexOf(c),stages=c.stages||{};
+        return `<div class="testtopic"><div class="tiny">${esc(c.chapter)}</div>
+        <label class="stage"><input type="checkbox" data-test-stage="${test.id}|${i}|theory" ${stages.theory?'checked':''}>Theory completed</label>
+        <label class="stage"><input type="checkbox" data-test-stage="${test.id}|${i}|questions" ${stages.questions?'checked':''}>Questions practiced</label>
+        <label class="stage"><input type="checkbox" data-test-stage="${test.id}|${i}|ready" ${stages.ready?'checked':''}>Preparation completed</label></div>`;
+      }).join('')}</div>`;
+    }).join('');
+    const days=Math.ceil((new Date(test.date+'T12:00:00')-new Date())/86400000);
+    return `<div class="card testcard">
+      <div class="statusline"><div><strong>${esc(test.name)}</strong><div class="tiny">${esc(test.date)} · ${days>=0?days+' day(s) to test':'Test date passed'}</div></div><button class="btn" data-test-delete="${test.id}">Delete</button></div>
+      <div class="statusline" style="margin:13px 0 7px"><span class="tiny">Preparation progress · ${done}/${n*3} stages</span><strong>${pct}%</strong></div>
+      <div class="bar"><span style="width:${pct}%"></span></div>
+      <div class="tiny" style="margin-top:7px">${n} chapters across ${[...new Set(chapters.map(c=>c.subject))].length} subjects</div>${subjectBlocks}
+    </div>`;
+  }).join(''):'<div class="empty">No tests yet. Create one above and add whole chapters from Physics, Chemistry or Mathematics.</div>';
+  document.querySelectorAll('[data-test-stage]').forEach(el=>el.onchange=()=>{
+    const [id,index,stage]=el.dataset.testStage.split('|');
+    const test=state.tests.find(t=>t.id===id);
+    if(!test||!test.chapters[Number(index)])return;
+    test.chapters[Number(index)].stages[stage]=el.checked;save();
+  });
+  document.querySelectorAll('[data-test-delete]').forEach(btn=>btn.onclick=()=>{
+    if(confirm('Delete this test and its preparation progress?')){
+      state.tests=state.tests.filter(t=>t.id!==btn.dataset.testDelete);save();
+    }
+  });
+}
+
+function renderAll(){renderSummary();renderSubjects();renderChapters();renderRecs('revisionList');renderRecs('dashRevisions');renderTests()}
 document.getElementById('nav').addEventListener('click',e=>{let b=e.target.closest('button[data-page]');if(!b)return;document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.page').forEach(x=>x.classList.toggle('hidden',x.id!==b.dataset.page))});
 document.querySelectorAll('[data-subject]').forEach(b=>b.onclick=()=>{currentSubject=b.dataset.subject;renderChapters()});
+
+document.getElementById('testPickSubject').innerHTML=subjects.map(s=>`<option>${s}</option>`).join('');
+document.getElementById('testPickSubject').onchange=fillTestPicker;
+fillTestPicker();
+document.getElementById('testAddChapter').onclick=()=>{
+  const subject=document.getElementById('testPickSubject').value;
+  const chapter=document.getElementById('testPickChapter').value;
+  if(!testDraft.some(x=>x.subject===subject&&x.chapter===chapter))
+    testDraft.push({subject,chapter,stages:{theory:false,questions:false,ready:false}});
+  renderTestDraft();
+};
+document.getElementById('testCreate').onclick=()=>{
+  const name=document.getElementById('testName').value.trim();
+  const date=document.getElementById('testDate').value;
+  if(!name||!date){alert('Enter a test name and date.');return}
+  if(!testDraft.length){alert('Add at least one chapter to this test.');return}
+  state.tests=state.tests||[];
+  state.tests.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),name,date,chapters:testDraft});
+  testDraft=[];
+  document.getElementById('testName').value='';
+  renderTestDraft();save();
+};
+
 document.getElementById('saveRevision').onclick=()=>{let s=document.getElementById('revSubject').value,c=document.getElementById('revChapter').value;state.revisions[s+'||'+c]={date:document.getElementById('revDate').value,confidence:document.getElementById('confidence').value};save()};
-document.getElementById('addExam').onclick=()=>{let name=document.getElementById('examName').value.trim(),date=document.getElementById('examDate').value;if(!name||!date){alert('Please enter a test name and date.');return}state.exams.push({name,date,subject:document.getElementById('examSubject').value,chapters:document.getElementById('examChapters').value});save();document.getElementById('examName').value='';document.getElementById('examChapters').value=''};
-document.getElementById('export').onclick=()=>{let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='jee-compass-backup.json';a.click();URL.revokeObjectURL(a.href)};
+document.getElementById('export').onclick=()=>{let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='jee-compass-2027-backup.json';a.click();URL.revokeObjectURL(a.href)};
 document.getElementById('importFile').onchange=async e=>{try{let obj=JSON.parse(await e.target.files[0].text());if(!obj||typeof obj!=='object')throw Error();state={...blank(),...obj};save();alert('Backup imported.')}catch(err){alert('Could not read that backup file.')}};
-document.getElementById('reset').onclick=()=>{if(confirm('Delete all your progress, revision history and tests from this browser?')){state=blank();save()}};
+document.getElementById('reset').onclick=()=>{if(confirm('Delete all your syllabus progress, revision history, test planner data from this browser?')){state=blank();save()}};
 fillRev();renderAll();
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script></body></html>
